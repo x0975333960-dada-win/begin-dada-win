@@ -1,0 +1,29 @@
+{
+  "_說明": "招生頁與 Google 表單共用的選項設定。修改後推上 GitHub：網站立即生效；表單由 Apps Script 同步（每小時自動，或在表單編輯畫面按『網站同步 → 立即同步』）。formValue 必須是表單上顯示的選項文字；label 是網站上顯示的名稱。",
+  "version": 1,
+  "updatedAt": "2026-12-03",
+  "formId": "1FAIpQLSfVK--WbovJsryrv_HhmLfpgKC24omJxI47kWTmen1rvUz8Dg",
+  "fields": {
+    "kid": "entry.960839053",
+    "phone": "entry.647223435",
+    "campus": "entry.1440900263",
+    "courses": "entry.1364677612",
+    "contactTime": "entry.943154459",
+    "source": "entry.37370261",
+    "agree": "entry.1607625163"
+  },
+  "branches": [
+    { "label": "麻豆分校", "formValue": "麻豆" },
+    { "label": "新市分校", "formValue": "新市" },
+    { "label": "大灣分校", "formValue": "大灣" }
+  ],
+  "courses": [
+    { "label": "南極乾冰", "formValue": "南極乾冰大冒險" },
+    { "label": "S-08 黏液星球", "formValue": "S-08 黏液星球（史萊姆）" },
+    { "label": "侏羅紀火山島", "formValue": "侏羅紀火山島" }
+  ],
+  "contactTimes": ["平日上午（09:00–12:00）", "平日下午（13:00–17:00）", "平日晚上（18:00–21:00）", "假日皆可", "隨時皆可"],
+  "sources": ["招生網頁", "傳單或海報", "分校現場", "Facebook 或 LINE", "親友介紹"],
+  "websiteSource": "招生網頁",
+  "consent": "我已閱讀並同意上述個資使用說明"
+}
